@@ -1,5 +1,5 @@
 -- This file is generated. Do not edit it by hand.
--- Source: https://wago.tools/db2/TaxiPath + TaxiPathNode (build 1.60.1.70532)
+-- Source: https://wago.tools/db2/TaxiPath + TaxiPathNode (build 1.60.1.71091)
 -- Prices are base copper. Geometry durations are estimates at 32 yards/second.
 -- A DB2 connection is not proof that a character is offered this flight.
 local lib = _G.LibTaxiData_Internal
@@ -34,7 +34,7 @@ lib.Paths = {
     [36] = { fromNodeID = 18, toNodeID = 21, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 12190.473, delaySeconds = 0.0, durationSeconds = 380.952, durationSource = "geometry-estimate", hasTeleports = false },
     [37] = { fromNodeID = 21, toNodeID = 18, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 12492.852, delaySeconds = 0.0, durationSeconds = 390.402, durationSource = "geometry-estimate", hasTeleports = false },
     [38] = { fromNodeID = 21, toNodeID = 11, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 14918.091, delaySeconds = 0.0, durationSeconds = 466.19, durationSource = "geometry-estimate", hasTeleports = false },
-    [39] = { fromNodeID = 11, toNodeID = 21, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 15025.682, delaySeconds = 0.0, durationSeconds = 469.553, durationSource = "geometry-estimate", hasTeleports = false },
+    [39] = { fromNodeID = 11, toNodeID = 21, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 14837.191, delaySeconds = 0.0, durationSeconds = 463.662, durationSource = "geometry-estimate", hasTeleports = false },
     [40] = { fromNodeID = 2, toNodeID = 19, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 7317.74, delaySeconds = 0.0, durationSeconds = 228.679, durationSource = "geometry-estimate", hasTeleports = false },
     [41] = { fromNodeID = 19, toNodeID = 2, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 6584.571, delaySeconds = 0.0, durationSeconds = 205.768, durationSource = "geometry-estimate", hasTeleports = false },
     [42] = { fromNodeID = 23, toNodeID = 22, basePriceCopper = 50, priceSource = "db2-base", distanceYards = 6744.995, delaySeconds = 0.0, durationSeconds = 210.781, durationSource = "geometry-estimate", hasTeleports = false },
@@ -226,7 +226,7 @@ lib.Paths = {
     [416] = { fromNodeID = 77, toNodeID = 25, basePriceCopper = 110, priceSource = "db2-base", distanceYards = 2380.26, delaySeconds = 0.0, durationSeconds = 74.383, durationSource = "geometry-estimate", hasTeleports = false },
     [417] = { fromNodeID = 25, toNodeID = 77, basePriceCopper = 110, priceSource = "db2-base", distanceYards = 2705.336, delaySeconds = 0.0, durationSeconds = 84.542, durationSource = "geometry-estimate", hasTeleports = false },
     [419] = { fromNodeID = 22, toNodeID = 77, basePriceCopper = 110, priceSource = "db2-base", distanceYards = 2598.615, delaySeconds = 0.0, durationSeconds = 81.207, durationSource = "geometry-estimate", hasTeleports = false },
-    [420] = { fromNodeID = 77, toNodeID = 22, basePriceCopper = 110, priceSource = "db2-base", distanceYards = 3409.622, delaySeconds = 0.0, durationSeconds = 106.551, durationSource = "geometry-estimate", hasTeleports = false },
+    [420] = { fromNodeID = 77, toNodeID = 22, basePriceCopper = 110, priceSource = "db2-base", distanceYards = 3407.239, delaySeconds = 0.0, durationSeconds = 106.476, durationSource = "geometry-estimate", hasTeleports = false },
     [421] = { fromNodeID = 77, toNodeID = 30, basePriceCopper = 430, priceSource = "db2-base", distanceYards = 3750.091, delaySeconds = 0.0, durationSeconds = 117.19, durationSource = "geometry-estimate", hasTeleports = false },
     [422] = { fromNodeID = 30, toNodeID = 77, basePriceCopper = 430, priceSource = "db2-base", distanceYards = 4111.15, delaySeconds = 0.0, durationSeconds = 128.473, durationSource = "geometry-estimate", hasTeleports = false },
     [423] = { fromNodeID = 72, toNodeID = 40, basePriceCopper = 730, priceSource = "db2-base", distanceYards = 7224.1, delaySeconds = 0.0, durationSeconds = 225.753, durationSource = "geometry-estimate", hasTeleports = false },
@@ -303,8 +303,6 @@ lib.Paths = {
     [11579] = { fromNodeID = 70, toNodeID = 3203, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 4113.428, delaySeconds = 0.0, durationSeconds = 128.545, durationSource = "geometry-estimate", hasTeleports = false },
     [11580] = { fromNodeID = 3203, toNodeID = 17, basePriceCopper = 830, priceSource = "db2-base", distanceYards = 9845.433, delaySeconds = 0.0, durationSeconds = 307.67, durationSource = "geometry-estimate", hasTeleports = false },
     [11581] = { fromNodeID = 17, toNodeID = 3203, basePriceCopper = 830, priceSource = "db2-base", distanceYards = 9766.745, delaySeconds = 0.0, durationSeconds = 305.211, durationSource = "geometry-estimate", hasTeleports = false },
-    [11582] = { fromNodeID = 3275, toNodeID = 3276, basePriceCopper = 330, priceSource = "db2-base", distanceYards = 1624.426, delaySeconds = 0.0, durationSeconds = 50.763, durationSource = "geometry-estimate", hasTeleports = false },
-    [11583] = { fromNodeID = 3276, toNodeID = 3275, basePriceCopper = 330, priceSource = "db2-base", distanceYards = 2028.899, delaySeconds = 0.0, durationSeconds = 63.403, durationSource = "geometry-estimate", hasTeleports = false },
     [11584] = { fromNodeID = 3276, toNodeID = 5, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 3917.116, delaySeconds = 0.0, durationSeconds = 122.41, durationSource = "geometry-estimate", hasTeleports = false },
     [11585] = { fromNodeID = 5, toNodeID = 3276, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 3962.462, delaySeconds = 0.0, durationSeconds = 123.827, durationSource = "geometry-estimate", hasTeleports = false },
     [11586] = { fromNodeID = 3276, toNodeID = 71, basePriceCopper = 630, priceSource = "db2-base", distanceYards = 3675.79, delaySeconds = 0.0, durationSeconds = 114.868, durationSource = "geometry-estimate", hasTeleports = false },
@@ -314,11 +312,11 @@ lib.Paths = {
 }
 
 lib.Source.paths = {
-    fingerprint = "abb7eb621350492dd9803c18833a508f6f3561741c868b18d93166524bc5d146",
-    pathCount = 304,
-    excludedPathCount = 24,
+    fingerprint = "a0f7249c63cc7641d3cc23d0af9fdb9dcd15ed31781105136e12c6163ab4fa2d",
+    pathCount = 302,
+    excludedPathCount = 26,
     manualPathCount = 0,
-    estimatedDurationCount = 299,
+    estimatedDurationCount = 297,
     unknownDurationCount = 5,
     unknownPriceCount = 0,
     estimateSpeedYardsPerSecond = 32.0,
