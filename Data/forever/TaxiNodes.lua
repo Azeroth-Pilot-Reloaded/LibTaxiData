@@ -1,11 +1,11 @@
 -- This file is generated. Do not edit it by hand.
--- Source: https://wago.tools/db2/TaxiNodes (build 1.60.1.70532)
+-- Source: https://wago.tools/db2/TaxiNodes (build 1.60.1.71091)
 local lib = _G.LibTaxiData_Internal
 if not lib then return end
 if not lib.Client or lib.Client.dataSet ~= "forever" then return end
 
 lib.Source = {
-    build = "1.60.1.70532",
+    build = "1.60.1.71091",
     profile = "forever",
     dataSet = "forever",
     gameType = "camelot",
@@ -13,7 +13,7 @@ lib.Source = {
     provider = "Wago Tools",
     tableName = "TaxiNodes",
     nodeCount = 91,
-    excludedNodeCount = 9,
+    excludedNodeCount = 10,
 }
 
 lib.Nodes = {
@@ -120,6 +120,7 @@ lib.ExcludedNodes = {
     [3260] = { reason = "quest-path-node", name = "Quest Path 11512: 1.60.0 - Dalaran Translocation Path" },
     [3261] = { reason = "quest-path-node", name = "Quest Path 11515: 1.60.0 - Shaman - Level 40 Quest - Thousand Needles - A - 6" },
     [3262] = { reason = "quest-path-node", name = "Quest Path 11517: 1.60.0 - Shaman - Level 40 Quest - Thousand Needles - A - 6 - Flight Back" },
+    [3361] = { reason = "quest-path-node", name = "Quest Path 12018: 1.60.1 - Zephras Isle - Spires Wind Bridge" },
 }
 
 lib.MissingPlayerConditions = {

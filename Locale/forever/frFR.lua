@@ -1,5 +1,5 @@
 -- This file is generated. Do not edit it by hand.
--- Source: https://wago.tools/db2/TaxiNodes (build 1.60.1.70532)
+-- Source: https://wago.tools/db2/TaxiNodes (build 1.60.1.71091)
 local lib = _G.LibTaxiData_Internal
 if not lib then return end
 if not lib.Client or lib.Client.dataSet ~= "forever" then return end
@@ -8,7 +8,7 @@ if GetLocale() ~= "frFR" then return end
 
 lib.Names = {
     [1] = "Abbaye de Comté-du-Nord",
-    [2] = "Stormwind, Elwynn",
+    [2] = "Hurlevent, Elwynn",
     [4] = "Colline des sentinelles, marche de l'Ouest",
     [5] = "Comté-du-Lac, les Carmines",
     [6] = "Forgefer, Dun Morogh",

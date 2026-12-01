@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "build": "1.60.1.70532",
-  "pathCount": 304,
-  "fingerprint": "abb7eb621350492dd9803c18833a508f6f3561741c868b18d93166524bc5d146",
-  "excludedPathCount": 24,
+  "build": "1.60.1.71091",
+  "pathCount": 302,
+  "fingerprint": "a0f7249c63cc7641d3cc23d0af9fdb9dcd15ed31781105136e12c6163ab4fa2d",
+  "excludedPathCount": 26,
   "manualPathCount": 0,
-  "estimatedDurationCount": 299,
+  "estimatedDurationCount": 297,
   "unknownDurationCount": 5,
   "unknownPriceCount": 0,
   "estimateSpeedYardsPerSecond": 32.0,
@@ -466,12 +466,12 @@
       "unknownPricePaths": []
     },
     "3275": {
-      "outgoingCount": 1,
+      "outgoingCount": 0,
       "unknownDurationPaths": [],
       "unknownPricePaths": []
     },
     "3276": {
-      "outgoingCount": 4,
+      "outgoingCount": 3,
       "unknownDurationPaths": [],
       "unknownPricePaths": []
     }
@@ -617,6 +617,18 @@
     },
     {
       "id": 11669,
+      "fromNodeID": 0,
+      "toNodeID": 0,
+      "reason": "same-node"
+    },
+    {
+      "id": 12018,
+      "fromNodeID": 3361,
+      "toNodeID": 3361,
+      "reason": "same-node"
+    },
+    {
+      "id": 12030,
       "fromNodeID": 0,
       "toNodeID": 0,
       "reason": "same-node"
