@@ -5,7 +5,7 @@
     "version": "retail",
     "channel": "live",
     "product": "wow",
-    "build": "12.1.7.71238",
+    "build": "12.1.7.71263",
     "default": true,
     "dataSet": "retail"
   },
@@ -15,8 +15,9 @@
     "version": "retail",
     "channel": "ptr",
     "product": "wowt",
-    "build": null,
-    "releaseBase": "retail"
+    "build": "12.1.7.71238",
+    "releaseBase": "retail",
+    "dataSet": "retail"
   },
   {
     "id": "mists",
