@@ -5,7 +5,7 @@
     "version": "retail",
     "channel": "live",
     "product": "wow",
-    "build": "12.1.7.71263",
+    "build": "12.1.7.71319",
     "default": true,
     "dataSet": "retail"
   },
@@ -25,7 +25,7 @@
     "version": "mists",
     "channel": "live",
     "product": "wow_classic",
-    "build": "5.5.4.71089",
+    "build": "5.5.4.71317",
     "default": true,
     "dataSet": "mists"
   },
@@ -45,7 +45,7 @@
     "version": "classic",
     "channel": "live",
     "product": "wow_classic_era",
-    "build": "1.15.9.70576",
+    "build": "1.15.9.71313",
     "default": true,
     "dataSet": "classic"
   },
