@@ -5,7 +5,7 @@
     "version": "retail",
     "channel": "live",
     "product": "wow",
-    "build": "12.1.7.71319",
+    "build": "12.1.7.71401",
     "default": true,
     "dataSet": "retail"
   },
