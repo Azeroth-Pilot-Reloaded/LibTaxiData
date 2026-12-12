@@ -15,7 +15,7 @@ lib.ClientVersions = {
 lib.ClientGameTypes = lib.ClientVersions
 
 lib.ClientProfiles = {
-    { profile = "retail", dataSet = "retail", version = "retail", gameType = "mainline", channel = "live", build = "12.1.7.71401", interface = 120107, product = "wow", default = true },
+    { profile = "retail", dataSet = "retail", version = "retail", gameType = "mainline", channel = "live", build = "12.1.7.71423", interface = 120107, product = "wow", default = true },
     { profile = "retail_ptr", dataSet = "retail", version = "retail", gameType = "mainline", channel = "ptr", build = "12.1.7.71238", interface = 120107, product = "wowt" },
     { profile = "mists", dataSet = "mists", version = "mists", gameType = "mists", channel = "live", build = "5.5.4.71317", interface = 50504, product = "wow_classic", default = true },
     { profile = "mists_ptr", dataSet = "mists_ptr", version = "mists", gameType = "mists", channel = "ptr", build = "5.5.4.67849", interface = 50504, product = "wow_classic_ptr" },
