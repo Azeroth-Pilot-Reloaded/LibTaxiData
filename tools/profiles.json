@@ -65,7 +65,7 @@
     "version": "anniversary",
     "channel": "ptr",
     "product": "wow_classic_era_ptr",
-    "build": "2.5.6.70006",
+    "build": "2.5.6.71321",
     "default": true,
     "dataSet": "tbc"
   }

@@ -21,5 +21,5 @@ lib.ClientProfiles = {
     { profile = "mists_ptr", dataSet = "mists_ptr", version = "mists", gameType = "mists", channel = "ptr", build = "5.5.4.67849", interface = 50504, product = "wow_classic_ptr" },
     { profile = "classic", dataSet = "classic", version = "classic", gameType = "classic", channel = "live", build = "1.15.9.71313", interface = 11509, product = "wow_classic_era", default = true },
     { profile = "wow_forever", dataSet = "forever", version = "forever", gameType = "camelot", channel = "beta", build = "1.60.1.71091", interface = 16001, product = "wow_classic_beta", default = true },
-    { profile = "tbc", dataSet = "tbc", version = "anniversary", gameType = "tbc", channel = "ptr", build = "2.5.6.70006", interface = 20506, product = "wow_classic_era_ptr", default = true },
+    { profile = "tbc", dataSet = "tbc", version = "anniversary", gameType = "tbc", channel = "ptr", build = "2.5.6.71321", interface = 20506, product = "wow_classic_era_ptr", default = true },
 }
