@@ -1,5 +1,5 @@
 -- This file is generated. Do not edit it by hand.
--- Source: https://wago.tools/db2/TaxiNodes (build 1.60.1.71091)
+-- Source: https://wago.tools/db2/TaxiNodes (build 1.60.2.71347)
 local lib = _G.LibTaxiData_Internal
 if not lib then return end
 if not lib.Client or lib.Client.dataSet ~= "forever" then return end
@@ -9,7 +9,7 @@ if GetLocale() ~= "ruRU" then return end
 lib.Names = {
     [1] = "Аббатство Североземья",
     [2] = "Штормград, Элвин",
-    [4] = "Сторожевой холм, Западный Край",
+    [4] = "Сторожевой холм, Западный край",
     [5] = "Приозерье, Красногорье",
     [6] = "Стальгорн, Дун Морог",
     [7] = "Гавань Менетилов, Болотина",
@@ -44,7 +44,7 @@ lib.Names = {
     [38] = "Деревня Ночных Охотников, Пустоши",
     [39] = "Прибамбасск, Танарис",
     [40] = "Прибамбасск, Танарис",
-    [41] = "Лунное Перо, Фералас",
+    [41] = "Оперенная Луна, Фералас",
     [42] = "Лагерь Мохаче, Фералас",
     [43] = "Заоблачный пик, Внутренние земли",
     [44] = "Храбростан, Азшара",

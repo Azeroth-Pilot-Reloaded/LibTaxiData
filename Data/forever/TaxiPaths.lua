@@ -1,5 +1,5 @@
 -- This file is generated. Do not edit it by hand.
--- Source: https://wago.tools/db2/TaxiPath + TaxiPathNode (build 1.60.1.71091)
+-- Source: https://wago.tools/db2/TaxiPath + TaxiPathNode (build 1.60.2.71347)
 -- Prices are base copper. Geometry durations are estimates at 32 yards/second.
 -- A DB2 connection is not proof that a character is offered this flight.
 local lib = _G.LibTaxiData_Internal
@@ -116,7 +116,7 @@ lib.Paths = {
     [289] = { fromNodeID = 26, toNodeID = 49, basePriceCopper = 830, priceSource = "db2-base", distanceYards = 4525.057, delaySeconds = 0.0, durationSeconds = 141.408, durationSource = "geometry-estimate", hasTeleports = false },
     [290] = { fromNodeID = 22, toNodeID = 44, basePriceCopper = 830, priceSource = "db2-base", distanceYards = 8069.793, delaySeconds = 0.0, durationSeconds = 252.181, durationSource = "geometry-estimate", hasTeleports = false },
     [291] = { fromNodeID = 44, toNodeID = 22, basePriceCopper = 830, priceSource = "db2-base", distanceYards = 7699.984, delaySeconds = 0.0, durationSeconds = 240.624, durationSource = "geometry-estimate", hasTeleports = false },
-    [293] = { fromNodeID = 51, toNodeID = 50, basePriceCopper = 0, priceSource = "db2-base", distanceYards = 4500.262, delaySeconds = 120.0, durationSeconds = 260.633, durationSource = "geometry-estimate", hasTeleports = false },
+    [293] = { fromNodeID = 51, toNodeID = 50, basePriceCopper = 0, priceSource = "db2-base", distanceYards = 4546.944, delaySeconds = 120.0, durationSeconds = 262.092, durationSource = "geometry-estimate", hasTeleports = false },
     [295] = { fromNodeID = 50, toNodeID = 51, basePriceCopper = 0, priceSource = "db2-base", durationSource = "unknown", crossWorld = true },
     [298] = { fromNodeID = 52, toNodeID = 49, basePriceCopper = 830, priceSource = "db2-base", distanceYards = 3638.847, delaySeconds = 0.0, durationSeconds = 113.714, durationSource = "geometry-estimate", hasTeleports = false },
     [301] = { fromNodeID = 35, toNodeID = 20, basePriceCopper = 0, priceSource = "db2-base", distanceYards = 4964.331, delaySeconds = 120.0, durationSeconds = 275.135, durationSource = "geometry-estimate", hasTeleports = true },
@@ -312,7 +312,7 @@ lib.Paths = {
 }
 
 lib.Source.paths = {
-    fingerprint = "a0f7249c63cc7641d3cc23d0af9fdb9dcd15ed31781105136e12c6163ab4fa2d",
+    fingerprint = "ba0c7bfd1c716281b4aa2a8e1b0d825322feec06321595660b3881ea4bb660ff",
     pathCount = 302,
     excludedPathCount = 26,
     manualPathCount = 0,
