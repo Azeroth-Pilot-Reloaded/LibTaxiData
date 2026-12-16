@@ -1,5 +1,5 @@
 -- This file is generated. Do not edit it by hand.
--- Source: https://wago.tools/db2/TaxiNodes (build 1.60.1.71091)
+-- Source: https://wago.tools/db2/TaxiNodes (build 1.60.2.71347)
 local lib = _G.LibTaxiData_Internal
 if not lib then return end
 if not lib.Client or lib.Client.dataSet ~= "forever" then return end
@@ -20,7 +20,7 @@ lib.Names = {
     [12] = "Darkshire, bois de la Pénombre",
     [13] = "Moulin-de-Tarren, Hillsbrad",
     [14] = "Austrivage, Hillsbrad",
-    [15] = "Maleterres de l'est",
+    [15] = "Maleterres de l’Est",
     [16] = "Refuge de l'Ornière, Arathi",
     [17] = "Trépas-d'Orgrim, Arathi",
     [18] = "Baie-du-Butin, Strangleronce",
